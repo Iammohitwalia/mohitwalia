@@ -1,10 +1,9 @@
-import { Brain, Briefcase, Clock3, Mail, MapPin, MessageCircle, Layers, Timer } from "lucide-react";
+import { Brain, Briefcase, Clock3, MapPin, MessageCircle, Layers, Timer } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Reveal } from "@/src/components/ui/Reveal";
 import { contactFacts, contactOffers } from "@/src/lib/contact-page";
 
 const factIcons: Record<(typeof contactFacts)[number]["label"], LucideIcon> = {
-  Email: Mail,
   WhatsApp: MessageCircle,
   Location: MapPin,
   "Time Zone": Clock3,
@@ -22,18 +21,6 @@ const offerIcons: Record<(typeof contactOffers)[number]["icon"], LucideIcon> = {
 const factCardClass =
   "flex h-full items-start gap-3 rounded-[24px] border border-line bg-white p-4 shadow-[0_10px_24px_-14px_rgba(15,23,42,0.22)]";
 
-function FactValue({ value }: { value: string }) {
-  const at = value.indexOf("@");
-  if (at === -1) return value;
-  return (
-    <>
-      {value.slice(0, at + 1)}
-      <wbr />
-      {value.slice(at + 1)}
-    </>
-  );
-}
-
 export function ContactInfo() {
   return (
     <div className="min-w-0">
@@ -48,7 +35,7 @@ export function ContactInfo() {
               <span className="min-w-0">
                 <span className="block text-[11px] font-semibold tracking-[0.12em] text-muted uppercase">{fact.label}</span>
                 <span className="mt-1 block text-sm font-semibold text-foreground">
-                  <FactValue value={fact.value} />
+                  {fact.value}
                 </span>
               </span>
             </>
@@ -78,7 +65,7 @@ export function ContactInfo() {
                   <span className="min-w-0">
                     <span className="block text-[11px] font-semibold tracking-[0.12em] text-muted uppercase">{fact.label}</span>
                     <span className="mt-1 block text-sm font-semibold text-foreground">
-                  <FactValue value={fact.value} />
+                  {fact.value}
                 </span>
                   </span>
                 </div>

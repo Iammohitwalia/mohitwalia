@@ -7,7 +7,6 @@ import { contact } from "@/src/lib/contact";
 import { navItems } from "@/src/lib/navigation";
 
 export function Footer() {
-  const year = new Date().getFullYear();
 
   return (
     <footer className="border-t border-line bg-white pb-[4.75rem] lg:pb-0">
@@ -71,14 +70,6 @@ export function Footer() {
               I&apos;ll help you turn it into a product that ships — from the first screen to the
               systems behind it.
             </p>
-            <div className="mt-4 space-y-1 text-sm font-semibold">
-              <a href={contact.phoneHref} className="block text-foreground transition-colors hover:text-accent">
-                {contact.phoneDisplay}
-              </a>
-              <a href={contact.emailHref} className="block text-foreground transition-colors hover:text-accent">
-                {contact.email}
-              </a>
-            </div>
             <Button
               href={contact.talkHref}
               shape="pill"
@@ -91,7 +82,7 @@ export function Footer() {
         </div>
 
         <div className="mt-6 flex flex-col items-center gap-3 px-[4.75rem] text-center text-sm text-muted lg:flex-row lg:items-center lg:justify-between lg:px-1 lg:text-left">
-          <p>© {year} Mohit Walia. All rights reserved.</p>
+          <p>© 2026-2027 Mohit Walia. All rights reserved.</p>
           <nav aria-label="Legal" className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
             <SiteLink href="/privacy" className="font-semibold text-foreground transition-colors hover:text-accent">
               Privacy Policy

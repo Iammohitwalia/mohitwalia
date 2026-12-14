@@ -30,8 +30,7 @@ export const contactTimelines = [
 ] as const;
 
 export const contactFacts = [
-  { label: "Email", value: contact.email, href: contact.emailHref },
-  { label: "WhatsApp", value: contact.phoneDisplay, href: contact.talkHref },
+  { label: "WhatsApp", value: "Chat with me", href: contact.talkHref },
   { label: "Location", value: "Himachal Pradesh, India", href: "" },
   { label: "Time Zone", value: "IST (UTC +5:30)", href: "" },
   { label: "Response Time", value: "Usually within 24 hours", href: "" },

@@ -75,9 +75,8 @@ export default function TermsPage() {
           <section>
             <h2>Law and contact</h2>
             <p className="mt-3">
-              These terms are governed by the laws of India. Questions can go to{" "}
-              <a href={contact.emailHref}>{contact.email}</a> or WhatsApp at{" "}
-              <a href={contact.talkHref}>{contact.phoneDisplay}</a>.
+              These terms are governed by the laws of India. Questions can be sent to me on{" "}
+              <a href={contact.talkHref}>WhatsApp</a>.
             </p>
           </section>
         </LegalDocument>

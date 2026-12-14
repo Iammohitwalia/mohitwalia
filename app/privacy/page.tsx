@@ -52,9 +52,8 @@ export default function PrivacyPage() {
           <section>
             <h2>How to reach me</h2>
             <p className="mt-3">
-              Questions about this policy can go to{" "}
-              <a href={contact.emailHref}>{contact.email}</a> or WhatsApp at{" "}
-              <a href={contact.talkHref}>{contact.phoneDisplay}</a>.
+              Questions about this policy can be sent to me on{" "}
+              <a href={contact.talkHref}>WhatsApp</a>.
             </p>
             <p className="mt-3">
               Related terms are on the <Link href="/terms">Terms &amp; Conditions</Link> page.

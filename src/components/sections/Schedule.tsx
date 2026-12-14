@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowUpRight, Calendar, Clock } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import type { FormEvent, PointerEvent } from "react";
 import { Reveal } from "@/src/components/ui/Reveal";
-import { contact, openWhatsApp } from "@/src/lib/contact";
+import { openWhatsApp } from "@/src/lib/contact";
 import {
   clockHourFromPointer,
   dayKey,
@@ -207,7 +207,7 @@ export function Schedule() {
               </li>
               <li className="flex items-center gap-3">
                 <ArrowUpRight className="h-4 w-4 text-accent" aria-hidden="true" />
-                Sent to {contact.phoneDisplay} on WhatsApp
+                Sent to me on WhatsApp
               </li>
             </ul>
           </div>
