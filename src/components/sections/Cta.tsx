@@ -45,7 +45,7 @@ export function Cta() {
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Button
-                href={contact.talkHref}
+                href={contact.upworkHref}
                 trailingIcon={<ArrowUpRight className="h-4 w-4" strokeWidth={2.25} aria-hidden="true" />}
                 className="w-full sm:w-auto"
               >

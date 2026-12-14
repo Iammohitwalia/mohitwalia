@@ -80,7 +80,7 @@ export function Hero() {
                 View My Work
               </Button>
               <Button
-                href={contact.talkHref}
+                href={contact.upworkHref}
                 variant="secondary"
                 className="w-full sm:w-auto"
                 trailingIcon={<Calendar className="h-4 w-4" strokeWidth={1.75} aria-hidden="true" />}

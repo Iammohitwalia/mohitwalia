@@ -71,7 +71,7 @@ export function Footer() {
               systems behind it.
             </p>
             <Button
-              href={contact.talkHref}
+              href={contact.upworkHref}
               shape="pill"
               className="mt-5 h-11 px-4 text-sm"
               trailingIcon={<ArrowUpRight className="h-4 w-4" aria-hidden="true" />}

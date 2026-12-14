@@ -84,7 +84,7 @@ export function BlogSidebar({
         <p className="text-[11px] font-semibold tracking-[0.16em] text-white/60 uppercase">Start a project</p>
         <p className="mt-3 text-[17px] leading-snug font-bold tracking-[-0.02em]">Tell me what you want to build.</p>
         <Button
-          href={contact.talkHref}
+          href={contact.upworkHref}
           variant="inverted"
           shape="pill"
           className="mt-5 h-11 w-full px-4 text-sm"

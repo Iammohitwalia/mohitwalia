@@ -80,7 +80,7 @@ export const faqs = [
   {
     question: "How do we get started?",
     answer:
-      "Send a note on WhatsApp with what you want to build. I reply there, and we can book a short intro call if the project is a fit.",
+      "Send a note on Upwork with what you want to build. I reply there, and we can book a short intro call if the project is a fit.",
   },
   {
     question: "Do you work with clients outside India?",

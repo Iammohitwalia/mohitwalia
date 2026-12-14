@@ -71,7 +71,7 @@ export function Hero({
                 {index.detailCta.primaryLabel}
               </Button>
               <Button
-                href={contact.talkHref}
+                href={contact.upworkHref}
                 variant="secondary"
                 trailingIcon={<ArrowUpRight className="h-4 w-4" aria-hidden="true" />}
                 className="w-full sm:w-auto"

@@ -201,7 +201,7 @@ export function Navbar() {
           <div className="relative z-10 flex items-center">
             <div className="hidden lg:block">
               <Button
-                href={contact.talkHref}
+                href={contact.upworkHref}
                 shape="pill"
                 className="h-11 px-4 text-sm"
                 leadingIcon={<MessageCircle className="h-4 w-4" aria-hidden="true" />}
@@ -303,7 +303,7 @@ export function Navbar() {
             </nav>
             <div className="p-5">
               <Button
-                href={contact.talkHref}
+                href={contact.upworkHref}
                 shape="pill"
                 className="w-full"
                 leadingIcon={<MessageCircle className="h-4 w-4" aria-hidden="true" />}

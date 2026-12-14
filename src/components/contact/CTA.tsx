@@ -22,12 +22,12 @@ export function CTA() {
                 Schedule a Discovery Call
               </Button>
               <Button
-                href={contact.talkHref}
+                href={contact.upworkHref}
                 variant="inverted"
                 trailingIcon={<ArrowUpRight className="h-4 w-4" aria-hidden="true" />}
                 className="w-full sm:w-auto"
               >
-                Chat on WhatsApp
+                Chat on Upwork
               </Button>
             </div>
           </div>

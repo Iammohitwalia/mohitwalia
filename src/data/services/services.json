@@ -109,7 +109,7 @@
   "faqs": {
     "eyebrow": "Questions",
     "heading": "Before we start.",
-    "description": "If your question is not here, send it on WhatsApp.",
+    "description": "If your question is not here, send it on Upwork.",
     "items": [
       {
         "question": "How do we begin?",
@@ -131,13 +131,13 @@
   },
   "cta": {
     "heading": "Ready to build your next product?",
-    "description": "Tell me what you want to ship. I will reply on WhatsApp, and we can book a call if the project is a fit.",
+    "description": "Tell me what you want to ship. I will reply on Upwork, and we can book a call if the project is a fit.",
     "primaryLabel": "Book a consultation",
-    "secondaryLabel": "Chat on WhatsApp"
+    "secondaryLabel": "Chat on Upwork"
   },
   "detailCta": {
     "primaryLabel": "Start your project",
-    "secondaryLabel": "Chat on WhatsApp"
+    "secondaryLabel": "Chat on Upwork"
   },
   "enquiry": {
     "budgets": [
@@ -154,10 +154,10 @@
       "Exploring"
     ],
     "availability": "Available for new projects",
-    "responseTime": "I reply on WhatsApp, usually the same day.",
+    "responseTime": "I reply on Upwork, usually the same day.",
     "resumeHref": "",
     "submitLabel": "Submit",
-    "whatsappLabel": "Chat on WhatsApp",
+    "whatsappLabel": "Chat on Upwork",
     "bookLabel": "Book a discovery call",
     "resumeLabel": "Download resume",
     "relatedLabel": "Related services"

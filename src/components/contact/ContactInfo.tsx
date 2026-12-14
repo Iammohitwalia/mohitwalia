@@ -4,7 +4,7 @@ import { Reveal } from "@/src/components/ui/Reveal";
 import { contactFacts, contactOffers } from "@/src/lib/contact-page";
 
 const factIcons: Record<(typeof contactFacts)[number]["label"], LucideIcon> = {
-  WhatsApp: MessageCircle,
+  Upwork: MessageCircle,
   Location: MapPin,
   "Time Zone": Clock3,
   "Response Time": Timer,

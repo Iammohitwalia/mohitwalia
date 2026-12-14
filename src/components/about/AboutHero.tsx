@@ -47,7 +47,7 @@ export function AboutHero() {
           </ul>
           <div className="mt-8">
             <Button
-              href={contact.talkHref}
+              href={contact.upworkHref}
               trailingIcon={<ArrowUpRight className="h-4 w-4" strokeWidth={2.25} aria-hidden="true" />}
             >
               Let&apos;s Work Together

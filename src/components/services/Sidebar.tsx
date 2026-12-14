@@ -34,7 +34,7 @@ export function Sidebar({
           />
         </div>
         <div className="mt-4 grid gap-2">
-          <Button href={contact.talkHref} variant="inverted" className="w-full">
+          <Button href={contact.upworkHref} variant="inverted" className="w-full">
             {enquiry.whatsappLabel}
           </Button>
           <Button href="/#schedule" variant="inverted" className="w-full">

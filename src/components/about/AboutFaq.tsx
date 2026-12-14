@@ -22,7 +22,7 @@ export function AboutFaq() {
             Frequently Asked Questions
           </h2>
           <p className="mt-4 max-w-md text-base leading-7 text-muted">
-            A few answers before we talk. If yours is not here, send it on WhatsApp.
+            A few answers before we talk. If yours is not here, send it on Upwork.
           </p>
         </Reveal>
 

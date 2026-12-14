@@ -21,7 +21,7 @@ export function CTA({ cta }: { cta: ServicesIndex["cta"] }) {
                 {cta.primaryLabel}
               </Button>
               <Button
-                href={contact.talkHref}
+                href={contact.upworkHref}
                 variant="inverted"
                 trailingIcon={<ArrowUpRight className="h-4 w-4" aria-hidden="true" />}
                 className="w-full sm:w-auto"
